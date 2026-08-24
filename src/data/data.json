@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "emojis": "🏴‍☠️🍖👒",
+    "answer": "One Piece",
+    "options": ["One Piece", "Naruto", "Bleach", "Dragon Ball"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/9/90/One_Piece%2C_Volume_61_Header.png"
+  },
+  {
+    "id": 2,
+    "emojis": "🍥🔥🦊",
+    "answer": "Naruto",
+    "options": ["Naruto", "One Piece", "My Hero Academia", "Attack on Titan"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/c/c9/Naruto_Universal_DVD_cover.png"
+  },
+  {
+    "id": 3,
+    "emojis": "💥🦸‍♂️⚡",
+    "answer": "My Hero Academia",
+    "options": ["Demon Slayer", "One Punch Man", "My Hero Academia", "Dragon Ball"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/5/5a/My_Hero_Academia_Volume_1.png"
+  },
+  {
+    "id": 4,
+    "emojis": "🩷👓☕",
+    "answer": "The Disastrous Life of Saiki K.",
+    "options": ["Spy x Family", "KonoSuba", "The Disastrous Life of Saiki K.", "Gintama"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/e3/Saiki_Kusuo_no_Psi-nan_volume_1.jpg"
+  },
+  {
+    "id": 5,
+    "emojis": "⚔️🌊🦋",
+    "answer": "Demon Slayer",
+    "options": ["Demon Slayer", "Bleach", "Jujutsu Kaisen", "Tokyo Ghoul"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/0/09/Demon_Slayer_-_Kimetsu_no_Yaiba_Volume_1.png"
+  },
+  {
+    "id": 6,
+    "emojis": "👊💪👨‍🦲",
+    "answer": "One Punch Man",
+    "options": ["One Punch Man", "Mob Psycho 100", "Dragon Ball", "Hunter x Hunter"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/c/c6/One_Punch_Man_one_shot_cover.png"
+  },
+  {
+    "id": 7,
+    "emojis": "👻⚔️🧡",
+    "answer": "Bleach",
+    "options": ["Bleach", "Naruto", "Jujutsu Kaisen", "Fullmetal Alchemist"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/7/72/Bleach_cover_01.jpg"
+  },
+  {
+    "id": 8,
+    "emojis": "🧿👹⚔️",
+    "answer": "Jujutsu Kaisen",
+    "options": ["Demon Slayer", "Jujutsu Kaisen", "Bleach", "Chainsaw Man"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/4/46/Jujutsu_kaisen_cover.jpg"
+  },
+  {
+    "id": 9,
+    "emojis": "🕵️‍♂️👩‍🦰🧒",
+    "answer": "Spy x Family",
+    "options": ["Spy x Family", "KonoSuba", "Death Note", "Kaguya-sama"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/b/b8/Spy_%C3%97_Family_volume_1.png"
+  },
+  {
+    "id": 10,
+    "emojis": "📓💀🍎",
+    "answer": "Death Note",
+    "options": ["Death Note", "Tokyo Ghoul", "Attack on Titan", "Code Geass"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/6f/Death_Note_Vol_1.jpg"
+  }
+]

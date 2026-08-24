@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..900;1,300..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Unbounded:wght@400;600;700;800;900&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #0d0a0d;
+    color: #f3f4f6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Unbounded', 'Montserrat', sans-serif;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0a0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a1b24;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e11d48;
+}
+
+/* Custom Backdrop Glows & Animations */
+.bg-radial-crimson {
+  background: radial-gradient(circle at 70% 30%, rgba(225, 29, 72, 0.25) 0%, rgba(157, 23, 77, 0.12) 35%, rgba(13, 10, 13, 0.95) 70%);
+}
+
+.bg-radial-purple {
+  background: radial-gradient(circle at 70% 30%, rgba(147, 51, 234, 0.25) 0%, rgba(88, 28, 135, 0.12) 35%, rgba(13, 10, 13, 0.95) 70%);
+}
+
+.bg-radial-gold {
+  background: radial-gradient(circle at 70% 30%, rgba(234, 179, 8, 0.25) 0%, rgba(161, 98, 7, 0.12) 35%, rgba(13, 10, 13, 0.95) 70%);
+}
+
+.text-glow {
+  text-shadow: 0 0 25px rgba(225, 29, 72, 0.5);
+}
+
+.border-glow {
+  box-shadow: 0 0 20px -3px rgba(225, 29, 72, 0.3);
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.03); }
+}
+
+.animate-pulse-slow {
+  animation: pulseGlow 6s ease-in-out infinite;
+}
